@@ -39,8 +39,8 @@ Currently exploring deep learning architectures, real-world vision applications,
 
 ### 📈 GitHub Stats
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Sajad&show_icons=true&theme=tokyonight" />
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=Sajad&theme=tokyonight" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=TheKidKy&show_icons=true&theme=tokyonight" />
+  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=TheKidKy&theme=tokyonight" />
 </p>
 
 ---
